@@ -175,8 +175,9 @@ useSeoMeta({
             I dati restano nell'Unione Europea.
           </li>
           <li>
-            <strong>Hetzner Online GmbH</strong> (Germania): server che ospita questo sito e lo strumento di
-            statistiche descritto più sotto. I dati restano nell'Unione Europea.
+            <strong>Hetzner Online GmbH</strong> (Germania): server che ospita questo sito, lo strumento di
+            statistiche descritto più sotto e i database dei contatti commerciali e delle richieste di sessione
+            descritti sopra. I dati restano nell'Unione Europea.
           </li>
           <li>
             <strong>Anthropic</strong> (Anthropic Ireland Limited, dati conservati negli Stati Uniti):
@@ -222,7 +223,9 @@ useSeoMeta({
           standard approvate dalla Commissione Europea, previste dall'art. 46 del RGPD e incluse nei contratti
           di trattamento dei dati stipulati con ciascuno di questi fornitori. Google può trattare i dati anche
           fuori dall'Unione Europea, sulla base delle clausole contrattuali standard e del Data Privacy
-          Framework.
+          Framework. Brevo ha i server principali in Francia e in Belgio, ma alcuni suoi sub-responsabili
+          possono trattare i dati fuori dall'Unione Europea, sulla base delle clausole contrattuali standard e,
+          per gli Stati Uniti, del Data Privacy Framework.
         </p>
         <p>
           Nessuno dei primi quattro fornitori offre l'archiviazione dei dati in Unione Europea per i servizi
