@@ -33,7 +33,7 @@ useSeoMeta({
           Privacy Policy
         </h1>
         <p class="text-[#a3a6b9] mt-4 leading-relaxed">
-          Ultimo aggiornamento: 21 novembre 2026.
+          Ultimo aggiornamento: 10 dicembre 2026.
         </p>
       </header>
 
@@ -189,9 +189,9 @@ useSeoMeta({
           </li>
           <li>
             <strong>OpenAI</strong> (OpenAI Ireland Limited, dati conservati negli Stati Uniti): secondo
-            assistente basato su intelligenza artificiale, usato per una revisione indipendente del lavoro e
-            per la produzione di contenuti. Legge le note di lavoro o una loro copia separata e non modifica
-            mai l'archivio originale.
+            assistente basato su intelligenza artificiale, usato per una revisione indipendente del lavoro,
+            per la produzione di contenuti e, in sessioni sul mio computer, per aggiornare le note di lavoro,
+            sempre un assistente alla volta. Le revisioni e l'accesso da remoto sono in sola lettura.
           </li>
           <li>
             <strong>Google Cloud Italy S.r.l.</strong> (Italia), per Google Workspace: caselle di posta
