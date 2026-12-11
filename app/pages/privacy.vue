@@ -33,7 +33,7 @@ useSeoMeta({
           Privacy Policy
         </h1>
         <p class="text-[#a3a6b9] mt-4 leading-relaxed">
-          Ultimo aggiornamento: 10 dicembre 2026.
+          Ultimo aggiornamento: 11 dicembre 2026.
         </p>
       </header>
 
@@ -228,8 +228,7 @@ useSeoMeta({
           per gli Stati Uniti, del Data Privacy Framework.
         </p>
         <p>
-          Nessuno dei primi quattro fornitori offre l'archiviazione dei dati in Unione Europea per i servizi
-          utilizzati.
+          Con i piani in uso, nessuno dei primi quattro fornitori archivia i dati in Unione Europea.
           Se hai bisogno che i tuoi dati non lascino il territorio europeo, scrivimi prima di inviare qualsiasi
           documento: esistono soluzioni alternative che si possono concordare per il singolo incarico.
         </p>
